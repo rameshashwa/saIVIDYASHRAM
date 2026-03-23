@@ -1,0 +1,17 @@
+{
+  "name": "sai-vidyashram",
+  "version": "1.0.0",
+  "description": "Physics Tuition in Salem - Sai Vidyashram",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML project - no build needed'",
+    "lint": "echo 'No linting configured for static HTML'"
+  },
+  "keywords": [],
+  "author": "Ramesh G - Sai Vidyashram",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
